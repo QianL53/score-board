@@ -1,0 +1,77 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #004194;
+    color: #ffffff;
+    font-family: Verdana, Geneva, sans-serif;
+    margin: 0;
+
+}
+
+#banner {
+    width: 400px;
+
+}
+
+h1, h2, h3, h4 {
+    margin: 8px 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.points {
+    background: #231F20;
+    width: 120px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 80px;
+    color: #F94F6D;
+    border-radius: 4px;
+    line-height: 1;
+    margin: 0;
+
+}
+
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+ } 
+
+.points--period {
+    width: 64px;
+ }
+
+ .points span {
+    transform: translate(1px, 4px);
+}
+
+.points--period span {
+    transform: translate(0, 4px);
+}
+
+
+
+button {
+    background:  #004194;
+    border: 1.6px solid #ffffff;
+    border-radius: 2px;
+    color: #ffffff;
+    padding: 6px;
+}
+
+.points-wrapper {
+    margin: 16px 0;
+}
